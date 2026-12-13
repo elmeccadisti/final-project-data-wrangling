@@ -1,0 +1,19 @@
+market_segment,deposit_type,total_reservations_segment_deposit,total_canceled_segment_deposit,cancellation_rate_segment_deposit
+Aviation,No Deposit,237,52,21.940928270042196
+Complementary,No Deposit,743,97,13.055181695827725
+Corporate,No Deposit,4957,679,13.69780108936857
+Corporate,Non Refund,334,312,93.41317365269461
+Corporate,Refundable,4,1,25.0
+Direct,No Deposit,12581,1916,15.229314044988474
+Direct,Non Refund,19,16,84.21052631578947
+Direct,Refundable,6,2,33.33333333333333
+Groups,No Deposit,10509,2974,28.29955276429727
+Groups,Non Refund,9172,9110,99.32402965547318
+Groups,Refundable,130,13,10.0
+Offline TA/TO,No Deposit,19209,3306,17.210682492581604
+Offline TA/TO,Non Refund,5006,5003,99.94007191370355
+Offline TA/TO,Refundable,4,2,50.0
+Online TA,No Deposit,56403,20668,36.643440951722425
+Online TA,Non Refund,56,53,94.64285714285714
+Online TA,Refundable,18,18,100.0
+Undefined,No Deposit,2,2,100.0

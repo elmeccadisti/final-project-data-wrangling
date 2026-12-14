@@ -2884,7 +2884,7 @@ Resort Hotel,0,24,2015,November,45,3,3,10,1,0.0,0,BB,ITA,Corporate,Corporate,0,0
 Resort Hotel,0,24,2015,November,45,3,3,10,2,0.0,0,BB,ITA,Corporate,Corporate,0,0,0,A,A,1,No Deposit,326.0,0,Transient,48.0,0,0,Check-Out,2015-11-16,1,1,8-30 hari
 Resort Hotel,0,24,2015,November,45,3,3,10,1,0.0,0,BB,FRA,Corporate,Corporate,0,0,0,A,A,2,No Deposit,334.0,0,Transient-Party,40.0,0,0,Check-Out,2015-11-16,1,1,8-30 hari
 Resort Hotel,0,24,2015,November,45,3,3,10,1,0.0,0,BB,FRA,Corporate,Corporate,0,0,0,A,F,2,No Deposit,334.0,0,Transient-Party,40.0,0,0,Check-Out,2015-11-16,1,0,8-30 hari
-Resort Hotel,0,1,2015,November,45,4,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2015-11-05,1,1,0-7 hari
+Resort Hotel,0,1,2015,November,45,4,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2015-11-05,1,0,0-7 hari
 Resort Hotel,0,2,2015,November,45,4,0,1,2,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240.0,0,Transient,59.0,0,0,Check-Out,2015-11-05,0,0,0-7 hari
 Resort Hotel,0,2,2015,November,45,4,0,2,1,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240.0,0,Transient,36.0,0,1,Check-Out,2015-11-06,0,0,0-7 hari
 Resort Hotel,0,0,2015,November,45,4,0,2,1,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,240.0,0,Transient,44.1,0,1,Check-Out,2015-11-06,0,0,0-7 hari
@@ -18108,7 +18108,7 @@ Resort Hotel,0,1,2015,November,45,4,0,1,2,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0
 Resort Hotel,0,1,2016,February,7,11,0,1,1,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,1,A,D,0,No Deposit,339.0,0,Transient,25.0,1,0,Check-Out,2016-02-12,0,0,0-7 hari
 Resort Hotel,0,0,2016,October,44,26,0,1,1,0.0,0,BB,PRT,Offline TA/TO,Direct,1,0,2,A,E,0,No Deposit,-1.0,0,Transient,56.0,1,0,Check-Out,2016-10-27,0,0,0-7 hari
 Resort Hotel,0,6,2015,November,45,3,0,2,1,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,D,0,No Deposit,240.0,0,Transient,35.1,0,1,Check-Out,2015-11-05,0,1,0-7 hari
-Resort Hotel,0,1,2015,November,45,4,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2015-11-05,1,1,0-7 hari
+Resort Hotel,0,1,2015,November,45,4,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2015-11-05,1,0,0-7 hari
 Resort Hotel,0,0,2017,January,5,31,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,1,0,1,A,D,1,No Deposit,88.0,0,Transient,35.0,0,0,Check-Out,2017-02-01,0,0,0-7 hari
 Resort Hotel,0,28,2015,November,45,4,0,1,2,0.0,0,BB,DEU,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,251.0,0,Transient,36.0,0,0,Check-Out,2015-11-05,0,0,8-30 hari
 Resort Hotel,0,9,2015,November,45,2,1,2,2,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,D,0,No Deposit,240.0,0,Transient,48.0,0,0,Check-Out,2015-11-05,0,0,8-30 hari
@@ -18398,8 +18398,8 @@ Resort Hotel,0,2,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,
 Resort Hotel,0,2,2015,November,47,18,0,1,2,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,38.0,0,0,Check-Out,2015-11-19,1,0,0-7 hari
 Resort Hotel,0,0,2015,November,47,17,0,2,2,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,8.0,0,Transient-Party,50.0,0,0,Check-Out,2015-11-19,0,0,0-7 hari
 Resort Hotel,0,0,2015,November,47,18,0,1,1,0.0,0,HB,ESP,Direct,Direct,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,54.0,0,0,Check-Out,2015-11-19,0,0,0-7 hari
-Resort Hotel,0,0,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,38.0,0,0,Check-Out,2015-11-19,1,1,0-7 hari
-Resort Hotel,0,0,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,38.0,0,0,Check-Out,2015-11-19,1,1,0-7 hari
+Resort Hotel,0,0,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,38.0,0,0,Check-Out,2015-11-19,1,0,0-7 hari
+Resort Hotel,0,0,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,38.0,0,0,Check-Out,2015-11-19,1,0,0-7 hari
 Resort Hotel,0,2,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,D,0,No Deposit,240.0,0,Transient,40.0,0,1,Check-Out,2015-11-19,0,0,0-7 hari
 Resort Hotel,0,6,2015,November,47,18,0,1,1,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,D,1,No Deposit,104.0,0,Transient,34.0,0,0,Check-Out,2015-11-19,0,0,0-7 hari
 Resort Hotel,0,0,2015,November,47,16,1,2,1,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,314.0,0,Transient,34.4,0,0,Check-Out,2015-11-19,0,0,0-7 hari
@@ -31121,7 +31121,7 @@ Resort Hotel,0,7,2016,December,51,13,0,2,1,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,
 Resort Hotel,0,2,2016,December,51,14,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,30.0,0,0,Check-Out,2016-12-15,1,1,0-7 hari
 Resort Hotel,0,12,2017,March,13,29,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,1,0,1,A,D,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2017-03-30,1,1,8-30 hari
 Resort Hotel,0,13,2017,May,19,8,1,0,1,0.0,0,BB,PRT,Corporate,Corporate,1,0,2,A,D,2,No Deposit,-1.0,0,Transient,45.0,0,0,Check-Out,2017-05-09,1,0,8-30 hari
-Resort Hotel,0,2,2016,December,51,14,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,30.0,0,0,Check-Out,2016-12-15,1,1,0-7 hari
+Resort Hotel,0,2,2016,December,51,14,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,D,0,No Deposit,-1.0,0,Transient,30.0,0,0,Check-Out,2016-12-15,1,0,0-7 hari
 Resort Hotel,0,56,2016,December,50,10,2,3,2,0.0,0,HB,GBR,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,241.0,0,Transient,60.98,0,1,Check-Out,2016-12-15,0,0,31-90 hari
 Resort Hotel,0,10,2016,December,51,12,1,2,2,0.0,0,BB,POL,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,26.0,0,Transient,36.0,0,0,Check-Out,2016-12-15,0,0,8-30 hari
 Resort Hotel,0,186,2016,December,50,10,2,3,2,0.0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,339.0,0,Transient,36.24,1,0,Check-Out,2016-12-15,0,0,181-365 hari
@@ -33407,7 +33407,7 @@ Resort Hotel,0,6,2017,February,8,20,1,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0
 Resort Hotel,0,5,2017,April,15,12,0,1,1,0.0,0,BB,PRT,Online TA,Corporate,1,0,1,A,A,0,No Deposit,468.0,0,Transient-Party,67.24,0,0,Check-Out,2017-04-13,0,0,0-7 hari
 Resort Hotel,0,21,2017,February,7,18,2,2,2,0.0,0,BB,GBR,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,241.0,0,Transient,47.25,1,0,Check-Out,2017-02-22,0,0,8-30 hari
 Resort Hotel,0,12,2017,February,7,17,2,3,2,0.0,0,BB,FRA,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,242.0,0,Transient,63.2,0,0,Check-Out,2017-02-22,0,0,8-30 hari
-Resort Hotel,0,0,2017,February,8,21,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2017-02-22,1,1,0-7 hari
+Resort Hotel,0,0,2017,February,8,21,0,1,1,0.0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,-1.0,0,Transient,35.0,0,0,Check-Out,2017-02-22,1,0,0-7 hari
 Resort Hotel,0,66,2017,February,7,18,2,2,2,2.0,0,HB,GBR,Online TA,TA/TO,0,0,0,G,G,0,No Deposit,240.0,0,Transient,136.0,0,0,Check-Out,2017-02-22,0,0,31-90 hari
 Resort Hotel,0,5,2017,February,8,20,1,1,2,0.0,0,BB,GBR,Direct,Direct,0,0,0,E,F,0,No Deposit,250.0,0,Transient,64.7,1,2,Check-Out,2017-02-22,0,0,0-7 hari
 Resort Hotel,0,0,2017,February,8,20,1,1,2,0.0,0,BB,BRA,Direct,Direct,0,0,0,C,C,0,No Deposit,-1.0,0,Transient,75.0,0,0,Check-Out,2017-02-22,0,0,0-7 hari

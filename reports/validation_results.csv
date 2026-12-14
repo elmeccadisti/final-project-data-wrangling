@@ -1,0 +1,8 @@
+ID,Pemeriksaan,Status,Keterangan
+D1,Schema Validation,PASS,Seluruh kolom yang dibutuhkan tersedia.
+D2,Data Type Validation,PASS,Tipe data variabel telah sesuai.
+D3,Domain Validation,PASS,Seluruh nilai memenuhi aturan domain.
+D4,Missing Value Validation,PASS,Tidak terdapat missing value pada variabel utama.
+D5,Duplicate Identification Validation,PASS,Penandaan exact duplicate sesuai dengan data asli.
+D6,Derived Variable Validation,PASS,Variabel lead_time_group sesuai dengan hasil transformasi.
+D7,Structural Validation,PASS,Struktur dataset telah sesuai.
